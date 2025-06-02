@@ -43,6 +43,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="76dp"
         android:hint="******"
+        app:passwordToggleEnabled="true"
         app:helperText="Введите ваш пароль"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"

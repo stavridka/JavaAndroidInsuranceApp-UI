@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/Policy"
+        android:title="Мои полисы"
+        android:icon="@drawable/rounded_article_person_24"/>
+    <item
+        android:id="@+id/ClculatePolicy"
+        android:title="Рассчитать полис"
+        android:icon="@drawable/outline_add_circle_24"/>
+    <item
+        android:id="@+id/Draft"
+        android:title="Черновик"
+        android:icon="@drawable/outline_drafts_24"/>
+
+</menu>

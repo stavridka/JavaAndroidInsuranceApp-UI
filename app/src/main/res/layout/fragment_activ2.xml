@@ -8,7 +8,6 @@
     android:layout_height="match_parent"
     tools:context=".Activ2Fragment">
 
-
     <ImageView
         android:id="@+id/ivCobalt"
         android:layout_width="200dp"

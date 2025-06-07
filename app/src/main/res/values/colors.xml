@@ -2,12 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-
-
     <color name="activ2color">#9DAAF6</color>
+
+
     <color name="colorPrimaryDark">#000</color>
     <color name="colorPrimary">#999F</color>
     <color name="textColor">#000E50</color>
     <color name="buttColor">#152C76</color>
     <color name="extraTextColor">#B8C1FB</color>
+
 </resources>

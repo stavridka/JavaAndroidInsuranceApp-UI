@@ -23,6 +23,8 @@ public class Activ2Fragment extends Fragment {
         View view = inflater.inflate(R.layout.fragment_activ2, container, false);
         TextView tv = view.findViewById(R.id.text);
         ImageView iv = view.findViewById(R.id.ivCobalt);
+        TextView tv1 =  view.findViewById(R.id.primer);
+        tv1.setText("2321323123123");
         return view;
     }
 }

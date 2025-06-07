@@ -35,25 +35,17 @@
             android:padding="18dp"
             android:text="wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
 wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddsssssssssssssssssssswssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss
-wssssssssйцйцйцйцйцйцsswцццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццццddddddddddddddddddddddddddddddddddssssssssssssssssssssssssss" />
-    </ScrollView>
+wssssssssйцйцйцйцй" />
 
-    <com.google.android.material.bottomnavigation.BottomNavigationView
-        android:id="@+id/bottomNavigationView"
+    </ScrollView>
+    <TextView
+        android:id='@+id/primer'
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:itemIconTint="@color/black"
-        app:itemTextColor="@color/black"
-        app:labelVisibilityMode="labeled"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:menu="@menu/menu_navigation_view" />
+        android:text="444444444"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/scroll"/>
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

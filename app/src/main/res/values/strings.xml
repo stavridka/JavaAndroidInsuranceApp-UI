@@ -17,5 +17,9 @@
     <string name="hintMireaPassword">password</string>
     <string name="mireaLoginButtonLabel">Log In</string>
     <string name="mireaGoToRegButton">Next Page</string>
+    <string name="success_check_icon">Иконка успешной регистрации</string>
+    <string name="registration_successful">Регистрация прошла успешно!</string>
+    <string name="registration_success_message">Теперь вы можете авторизоваться в приложении используя ваши учетные данные.</string>
+    <string name="excellent">Отлично</string>
 
 </resources>

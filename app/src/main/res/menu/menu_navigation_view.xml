@@ -5,12 +5,12 @@
         android:title="Мои полисы"
         android:icon="@drawable/rounded_article_person_24"/>
     <item
-        android:id="@+id/ClculatePolicy"
+        android:id="@+id/CalculatePolicy"
         android:title="Рассчитать полис"
         android:icon="@drawable/outline_add_circle_24"/>
     <item
         android:id="@+id/Draft"
-        android:title="Черновик"
+        android:title="Черновики"
         android:icon="@drawable/outline_drafts_24"/>
 
 </menu>

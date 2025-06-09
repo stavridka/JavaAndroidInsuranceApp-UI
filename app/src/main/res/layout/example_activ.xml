@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary">
+
+
+    <TextView
+        android:id="@+id/mireaLoginTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30sp"
+        android:fontFamily="@font/aldrich"
+        android:text="@string/mireaLogin"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/etMireaLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mireaLoginTitle"
+        android:ems="10"
+        android:layout_marginTop="30sp"
+        android:layout_marginHorizontal="30sp"
+        android:backgroundTint="@color/textColor"
+        android:fontFamily="@font/aldrich"
+        android:hint="@string/hintMireaLogin"
+        android:inputType="text"
+        android:textColor="@color/textColor" />
+
+    <EditText
+        android:id="@+id/etMireaPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/etMireaLogin"
+        android:ems="10"
+        android:layout_marginTop="30sp"
+        android:layout_marginHorizontal="30sp"
+        android:backgroundTint="@color/textColor"
+        android:fontFamily="@font/aldrich"
+        android:hint="@string/hintMireaPassword"
+        android:inputType="text"
+        android:textColor="@color/textColor" />
+
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/etMireaPassword"
+        android:layout_marginHorizontal="50sp"
+        android:layout_marginTop="30sp"
+        android:backgroundTint="@color/buttColor"
+        android:fontFamily="@font/aldrich"
+        android:text="@string/mireaLoginButtonLabel"
+        android:textColor="@color/extraTextColor"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/mireaLoginTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30sp"
+        android:layout_below="@+id/loginButton"
+        android:fontFamily="@font/aldrich"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/goToRegButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mireaLoginTask"
+        android:layout_marginHorizontal="50sp"
+        android:layout_marginTop="90sp"
+        android:backgroundTint="@color/buttColor"
+        android:fontFamily="@font/aldrich"
+        android:text="@string/mireaGoToRegButton"
+        android:textColor="@color/extraTextColor"
+        android:textSize="16sp"
+        android:onClick="onClick1"/>
+
+</RelativeLayout>
